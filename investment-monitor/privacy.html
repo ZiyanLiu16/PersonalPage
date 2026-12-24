@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Investment Daily Monitor uses Google account data.">
+  <title>Privacy Policy | Investment Daily Monitor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <nav aria-label="Site navigation"><a href="./">Investment Daily Monitor</a></nav>
+    <h1>Privacy Policy</h1>
+    <p>Investment Daily Monitor is a personal news monitoring tool operated by Ziyan Liu. This policy explains how it uses Google account data.</p>
+
+    <h2>Data accessed and purpose</h2>
+    <p>The workflow requests the <code>gmail.send</code> OAuth scope to send investment news alerts. It uses the configured sender and recipient addresses, OAuth credentials, and the subject and body of each generated alert. It does not read, search, modify, or delete mailbox messages or access contacts.</p>
+
+    <h2>Storage and processing</h2>
+    <p>The OAuth client credentials and refresh token are stored in GitHub Actions Secrets. A workflow exchanges the refresh token with Google for an access token and submits alerts to the Gmail API. The workflow may store alert text and delivery status in a private GitHub repository. These public pages do not store or publish OAuth credentials.</p>
+    <p>The workflow sends public news inputs to OpenAI for analysis. It does not send Gmail credentials, mailbox contents, or configured email addresses to OpenAI.</p>
+
+    <h2>Retention and revocation</h2>
+    <p>The operator keeps the OAuth credentials in GitHub Secrets while automated delivery is enabled. The operator can remove the secret to stop future runs from accessing it and <a href="https://myaccount.google.com/connections">revoke the app’s access in their Google Account</a> at any time. Previously sent email and archived alert records are managed separately in Gmail and GitHub.</p>
+
+    <h2>Google API data</h2>
+    <p>Investment Daily Monitor’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this policy, contact <a href="https://www.linkedin.com/in/ziyan-liu-50391894">Ziyan Liu on LinkedIn</a>.</p>
+  </main>
+</body>
+</html>
